@@ -1,0 +1,21 @@
+Bálatologató
+============
+Raktáros jellegű kirakós ISOBUS Virtual Terminalra.
+Csak virtuális vagy próbabuszra. Traktorra ne kösd!
+
+1. Csomagold ki az egész ZIP-et.
+2. Indíts el egy hubot:      https://github.com/gunicsba/can-tcp-hub
+   és egy VT-t:              https://github.com/Open-Agriculture/AgIsoVirtualTerminal
+   A VT-ben a Proemion CANlink meghajtót válaszd, a hub címével.
+3. Indítsd el a balatologato.bat fájlt. Az alapcím 127.0.0.1:30004, másik hubhoz:
+   balatologato.bat --interface 192.168.1.50:30000
+
+A program nincs aláírva, ezért a Windows figyelmeztethet az első indításkor.
+
+Told a bálákat a piros pontokra a VT gombjaival, vagy a konzolablakban:
+nyilak: mozgás, Backspace: vissza, R: újra, N / P: következő / előző pálya, Ctrl+C: kilépés
+
+A levels.txt átírásával saját pályát is készíthetsz.
+
+Forrás:  https://github.com/gunicsba/AgIsoBalatologato (WTFPL, LICENSE.txt)
+A program az AgIsoStack++ könyvtárat tartalmazza (MIT, AgIsoStack-LICENSE.txt).
